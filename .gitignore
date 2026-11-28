@@ -1,0 +1,11 @@
+﻿.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# Local database
+App_Data/*.mdf
+App_Data/*.ldf
+*.mdf
+*.ldf
